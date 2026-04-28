@@ -1,0 +1,29 @@
+# Node
+node_modules/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# Testing
+coverage/
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.json
+
+# Editor directories and files
+.idea
+.DS_Store
+*.sw?
+.playwright-mcp
+
+# Local
+*.local
+_site/

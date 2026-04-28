@@ -1,0 +1,44 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "docker: up",
+			"type": "shell",
+			"command": "docker compose up --build",
+			"isBackground": true,
+			"problemMatcher": {
+				"pattern": {
+					"regexp": "."
+				},
+				"background": {
+					"activeOnStart": true,
+					"beginsPattern": "^.*Attaching to.*",
+					"endsPattern": "^.*ready in.*"
+				}
+			},
+			"presentation": {
+				"reveal": "always"
+			},
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			}
+		},
+		{
+			"label": "backend: dev",
+			"type": "shell",
+			"command": "npm run dev",
+			"options": { "cwd": "${workspaceFolder}/backend" },
+			"group": "build",
+			"problemMatcher": []
+		},
+		{
+			"label": "frontend: dev",
+			"type": "shell",
+			"command": "npm run dev",
+			"options": { "cwd": "${workspaceFolder}/frontend" },
+			"group": "build",
+			"problemMatcher": []
+		}
+	]
+}
